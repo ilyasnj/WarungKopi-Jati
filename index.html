@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warung Kopi Jati</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        *.header {
+           background: url("l.jpeg") center/cover no-repeat;
+           height: 250px;
+           width: 100%;
+           max-width: 100%;
+           color: white;
+           text-align: center;
+           padding-top: 150px;
+           box-sizing: border-box;
+        }
+        nav {
+            background: #3f5a76;
+            padding: 15px 0;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background: #d2691e;
+        }
+        .clock {
+            background: #333;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+        .about {
+            text-align: center;
+            margin: 40px 0;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            text-align: center;
+        }
+        footer { 
+            background: #3f5a76; 
+            color: white; 
+            padding: 20px; 
+            text-align: center; 
+            margin-top: 50px; 
+            font-family: 'Times New Roman', Times, serif; 
+        }
+        body {
+            margin: 0;
+           font-family:cursive;
+            background-color: #f4f4f4;
+        }
+        .text-box {
+           background-color: #8bbbff;   
+           color: #1f2a1f;
+           padding: 25px;               
+           border-radius: 12px; 
+        }
+    </style>
+     <script>
+    function tampilWaktu() {
+      const waktu = new Date();
+
+      const tanggal = new Intl.DateTimeFormat('id-ID', {
+        day: '2-digit',
+        month: '2-digit',
+        year: 'numeric'
+      }).format(waktu).replaceAll('/', '-');
+
+      document.getElementById("jam").innerHTML =
+        tanggal + " | " + waktu.toLocaleTimeString('id-ID');
+    }
+
+    setInterval(tampilWaktu, 1000);
+  </script>
+</head>
+<body>
+    <div class="header"></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="lgaleri.html">Gallery</a>
+        <a href="reservasi.html">Reservasi</a>
+    </nav>
+
+    <div class="clock" id="jam"></div>
+
+    <div class="container">
+         <div class="text-box">
+        <div class="about">
+            <h2>Selamat Datang</h2>
+            <p>Warung Kopi Jati hadir sebagai tempat terbaik untuk menikmati secangkir kopi hangat dengan cita rasa autentik dari berbagai daerah di Indonesia. Dengan biji kopi pilihan yang diolah secara tradisional, setiap tegukan menghadirkan kehangatan dan kenikmatan yang tak terlupakan. Suasana warkop yang nyaman, dipadukan dengan camilan lezat seperti pisang goreng dan roti bakar, menjadikan setiap kunjungan lebih istimewa. Harga yang terjangkau membuat Warung Kopi Jati menjadi pilihan tepat bagi siapa saja yang ingin bersantai, berdiskusi, atau sekadar melepas penat. Mari datang dan rasakan pengalaman ngopi yang sesungguhnya—kopi berkualitas, suasana hangat, dan kebersamaan yang selalu terasa di Warung Kopi Jati.</p>
+            <p>Ngopi kini bukan hanya soal rasa, tapi juga gaya hidup. Warung Kopi jati menghadirkan konsep warkop modern dengan sentuhan tradisional. Nikmati kopi berkualitas sambil berselancar di internet dengan Wi-Fi gratis, ditemani suasana santai yang cocok untuk belajar, bekerja, atau sekadar nongkrong. Menu camilan kami yang variatif membuat setiap kunjungan lebih menyenangkan. Dengan harga ramah di kantong, Warung Kopi Jati adalah pilihan tepat bagi generasi muda yang ingin tetap dekat dengan akar budaya sambil menikmati kenyamanan masa kini.</p>
+        </div>
+        </div>
+        <div class="features">
+            <div class="card">
+                <div class></div>
+                <h4>Kopi Berkualitas</h4>
+                <p>Biji kopi pilihan dari Aceh, Toraja, dan Bali</p>
+            </div>
+            <div class="card">
+                <div class></div>
+                <h4>Cemilan Nikmat</h4>
+                <p>Pisang goreng, roti bakar, dan kue tradisional</p>
+            </div>
+            <div class="card">
+                <div class></div>
+                <h4>Tempat Nyaman</h4>
+                <p>Suasana santai dengan dekorasi tradisional</p>
+            </div>
+            <div class="card">
+                <div class></div>
+                <h4>Harga Terjangkau</h4>
+                <p>Mulai dari Rp 10.000 per cangkir</p>
+            </div>
+        </div>
+
+        <div class="about">
+            <h2>Jam Buka</h2>
+            <p>Senin - Jumat: 07:00 - 22:00 | Sabtu - Minggu: 08:00 - 23:00</p>
+        </div>
+    </div>
+
+    <footer>
+        <p style="margin-top: 15px;">© 2026 - Ilyas Nugroho Jati - 251011701133 - 01SIFP016</p>
+    </footer>
+
+</body>
+</html>

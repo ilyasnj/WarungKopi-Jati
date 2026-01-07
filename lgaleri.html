@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Warung Kopi Jati</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        * body {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            background: #f5f5f5;
+        }
+        .header {
+           background: url("l.jpeg") center/cover no-repeat;
+           height: 250px;
+           width: 100%;
+           max-width: 100%;
+           color: white;
+           text-align: center;
+           padding-top: 150px;
+           box-sizing: border-box;
+        }
+        nav {
+            background: #3f5a76;
+            padding: 15px 0;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background: #d2691e;
+        }
+        .clock {
+            background: #333;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .photo {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .photo img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        .desc {
+            padding: 15px;
+        }
+        .desc h3 {
+            margin-bottom: 5px;
+        }
+        .desc p {
+            color: #666;
+            font-size: 0.9em;
+        }
+        footer { 
+            background: #3f5a76; 
+            color: white; 
+            padding: 20px; 
+            text-align: center; 
+            margin-top: 50px; 
+            font-family: 'Times New Roman', Times, serif; 
+        }
+    </style>
+    <script>
+    function tampilWaktu() {
+      const waktu = new Date();
+
+      const tanggal = new Intl.DateTimeFormat('id-ID', {
+        day: '2-digit',
+        month: '2-digit',
+        year: 'numeric'
+      }).format(waktu).replaceAll('/', '-');
+
+      document.getElementById("jam").innerHTML =
+        tanggal + " | " + waktu.toLocaleTimeString('id-ID');
+    }
+
+    setInterval(tampilWaktu, 1000);
+  </script>
+</head>
+<body>
+    <div class="header"></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="lgaleri.html">Gallery</a>
+        <a href="reservasi.html">Reservasi</a>
+    </nav>
+
+    <div class="clock" id="jam"></div>
+
+    <div class="container">    
+        <div class="gallery">
+            
+            <div class="photo">
+                <img src="interior.jpg" alt="Foto 1">
+                <div class="desc">
+                    <h3>Interior Warung</h3>
+                    <p>interior yang nyaman</p>
+                </div>
+            </div>
+
+            <div class="photo">
+                <img src="nathan-dumlao-pnmRtTHWqDM-unsplash.jpg" alt="Foto 2">
+                <div class="desc">
+                    <h3>Kopi Signature</h3>
+                    <p>Kopi spesial kami</p>
+                </div>
+            </div>
+
+            <div class="photo">
+                <img src="kopay.jpg" alt="Foto 3">
+                <div class="desc">
+                    <h3>Proses Brewing</h3>
+                    <p>Barista menyeduh kopi</p>
+                </div>
+            </div>
+
+            <div class="photo">
+                <img src="nathan-dumlao-ikU3J1nr52w-unsplash.jpg" alt="Foto 4">
+                <div class="desc">
+                    <h3>Latte Art</h3>
+                    <p>Seni latte art</p>
+                </div>
+            </div>
+
+            <div class="photo">
+                <img src="oana-cristina-Y13NFX4aEMY-unsplash.jpg" alt="Foto 5">
+                <div class="desc">
+                    <h3>Es Kopi Susu</h3>
+                    <p>Minuman favorit</p>
+                </div>
+            </div>
+
+            <div class="photo">
+                <img src="pisanggrg.jpg" alt="Foto 6">
+                <div class="desc">
+                    <h3>Cemilan</h3>
+                    <p>Pisang goreng </p>
+                </div>
+            </div>
+
+            <div class="photo">
+                <img src="mike-kenneally-TD4DBagg2wE-unsplash.jpg" alt="Foto 7">
+                <div class="desc">
+                    <h3>Coffee Beans</h3>
+                    <p>Biji kopi pilihan</p>
+                </div>
+            </div>
+
+            <div class="photo">
+                <img src="outdoor.jpg" alt="Foto 8">
+                <div class="desc">
+                    <h3>Area Outdoor</h3>
+                    <p>Tempat duduk outdoor</p>
+                </div>
+            </div>
+
+            <div class="photo">
+                <img src="suasana.jpg" alt="Foto 9">
+                <div class="desc">
+                    <h3>Suasana Warung</h3>
+                    <p>Suasana hangat dan nyaman</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p style="margin-top: 15px;">© 2026 - Ilyas Nugroho Jati - 251011701133 - 01SIFP016</p>
+    </footer>
+</body>
+</html>
